@@ -1,5 +1,7 @@
 # claude-statusline
 
+[English](README.md) | [中文](README_zh-CN.md)
+
 Terminal-style status bar for [Claude Code](https://docs.anthropic.com/en/docs/claude-code). Three compact rows below the input box showing model info, context usage, token counts, and keyboard hints.
 
 ## Preview
@@ -34,7 +36,7 @@ CTX [█░░░░░░░] 12% │ Win:200K │ In:18K │ Out:3K
 **Windows (PowerShell):**
 
 ```powershell
-git clone https://github.com/<you>/claude-statusline.git
+git clone https://github.com/senningi47/claude-statusline.git
 cd claude-statusline
 powershell -ExecutionPolicy Bypass -File install.ps1
 ```
@@ -42,7 +44,7 @@ powershell -ExecutionPolicy Bypass -File install.ps1
 **Linux / macOS:**
 
 ```bash
-git clone https://github.com/<you>/claude-statusline.git
+git clone https://github.com/senningi47/claude-statusline.git
 cd claude-statusline
 bash install.sh
 ```
